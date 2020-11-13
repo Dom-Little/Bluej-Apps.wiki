@@ -2,7 +2,6 @@
 ### Description
 This app is a simple simulation of a ticket machine where the user enter real money and is able to purchase a ticket
 ### Requirements
-Edit your copy of **App02-ticketmachine** as a starting point and make it more realistic by offering tickets to three local stations
 1. Aylesbury costing £2.20
 2. Amersham costing £3.00
 3. High Wycombe costing £3.30</br>
