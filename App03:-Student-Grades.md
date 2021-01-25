@@ -29,4 +29,10 @@ Marks are always whole numbers and they can be converted into grades using the f
 [Testing Student Grades](https://github.com/Dom-Little/Bluej-Apps/tree/master//app03-studentGrades/App03Testing.txt
 )   
 ## Evaluation
-<em>To be replaced by the student</em>
+1. A student can be created with a name and an ID.
+2. A student id will be created using the first 3 letters of there name and there number ID.
+3. A course can be created.
+4. Modules can be created and assigned to a course.
+5. A Student Can enrol on a course.
+6. A percentage mark can be awarded to a course.
+7. An average mark can be determined from the percentage mark of all 4 modules.
