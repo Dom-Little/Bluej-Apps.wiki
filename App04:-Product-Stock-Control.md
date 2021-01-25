@@ -24,11 +24,13 @@ You must create a StockManager object that can be called stock, or manager.  The
 ![Printing All Projects](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/StockDemoTests.jpg)
 ## Design
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App04-classes.jpg)
-## UML Design
 
 ## Testing
 [Testing Product](https://github.com/Dom-Little/Bluej-Apps/tree/master/app04-products//Products.txt)
    
 
 ## Evaluation
->
+1. The user can add any number of stock to the stock list.
+2. They can sell items from the stock list.
+3. They can remove and rename items on the list.
+4. They can print stock based on its name, it can print all stock that is below a certain threshold and it can print all stock and its product ID.
