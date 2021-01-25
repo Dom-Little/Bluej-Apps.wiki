@@ -71,5 +71,7 @@ This concept is introduced in Chapter 6 of BlueJ
 
 Evaluation
 
-
-*To be completed by the student*
+1. A ticket machine can be made
+2. The ticket machine can issue flat fare tickets.
+3. A ticket contains the price and destination.
+4. A user can buy as many tickets as they want given they enter the correct amount of money.
